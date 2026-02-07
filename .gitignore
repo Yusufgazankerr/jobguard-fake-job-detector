@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (we do NOT commit raw or processed data)
+data/raw/
+data/processed/
+
+# Logs & temp
+logs/
+*.log
+.tmp/
+
+# PyCharm
+.idea/
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pkl
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (never commit raw data)
+data/raw/
+data/processed/
+
