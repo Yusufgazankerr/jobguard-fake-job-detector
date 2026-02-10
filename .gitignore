@@ -48,3 +48,7 @@ __pycache__/
 data/raw/
 data/processed/
 
+# Trained models (don't commit heavy artifacts)
+models/*.joblib
+models/*.pkl
+
